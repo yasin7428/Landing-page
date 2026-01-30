@@ -1,6 +1,6 @@
 import React from "react";
 import Tilt from "react-parallax-tilt"
-import { LightningIcon, ShildIcon, MobileIcon, GlobalIcon, CodeIcon, ImprovingIcon} from "./icons";
+import { LightningIcon, ShildIcon, MobileIcon, GlobalIcon, CodeIcon, ImprovingIcon} from "./Icons";
 import "./Cards.css";
 import { motion } from "framer-motion";
 
